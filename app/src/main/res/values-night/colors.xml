@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#5e92f3</color>
+    <color name="accent">#FFB74D</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Text Colors - INVERTED for dark mode -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+    <color name="divider">#424242</color>
+
+    <!-- Background Colors - DARK -->
+    <color name="background">#121212</color>
+    <color name="card_background">#1E1E1E</color>
+
+    <!-- Shimmer - DARKER -->
+    <color name="shimmer_base">#2C2C2C</color>
+    <color name="shimmer_highlight">#3D3D3D</color>
+
+    <!-- Breaking News -->
+    <color name="breaking_news_bg">#B71C1C</color>
+
+    <!-- Tags -->
+    <color name="tag_background">#1E3A5F</color>
+    <color name="tag_text">#90CAF9</color>
+</resources>

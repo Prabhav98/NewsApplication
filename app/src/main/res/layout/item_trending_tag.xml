@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <com.google.android.material.chip.Chip
+        android:id="@+id/chipTag"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:textSize="14sp"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:fontFamily="sans-serif-medium"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        app:chipBackgroundColor="@color/tag_background"
+        app:chipStrokeColor="@color/primary"
+        app:chipStrokeWidth="1dp"
+        app:chipCornerRadius="20dp"
+        app:rippleColor="@color/primary_light"
+        app:chipMinHeight="40dp"
+        app:chipStartPadding="12dp"
+        app:chipEndPadding="12dp"
+        style="@style/Widget.MaterialComponents.Chip.Action" />
+
+</LinearLayout>
